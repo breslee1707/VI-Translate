@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <sub>Xây dựng và duy trì bởi <a href="https://www.tiktok.com/@huyg.ai">Lê Ngọc Gia Huy · huyg.ai</a></sub>
+  <sub>Xây dựng và duy trì bởi <a href="https://breslee1707.github.io/">Lê Ngọc Gia Huy</a> · <a href="https://www.tiktok.com/@huyg.ai">huyg.ai</a></sub>
 </p>
 
 <p align="center">
@@ -378,5 +378,5 @@ Thư mục [`pdf2zh/`](pdf2zh/) là bản fork của nhân xử lý PDF từ [PD
 </p>
 
 <p align="center">
-  <sub>Xây dựng &amp; duy trì bởi <a href="https://www.tiktok.com/@huyg.ai">Lê Ngọc Gia Huy (huyg.ai)</a></sub>
+  <sub>Xây dựng &amp; duy trì bởi <a href="https://breslee1707.github.io/">Lê Ngọc Gia Huy</a> (<a href="https://www.tiktok.com/@huyg.ai">huyg.ai</a>)</sub>
 </p>
